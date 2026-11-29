@@ -1681,7 +1681,7 @@
             "open_issues": 495,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52771,
+            "stars": 52777,
             "topics": [
               "angular",
               "capacitor",
@@ -2442,11 +2442,11 @@
             "id": 16089035,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:34:28Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-28T20:33:28Z",
+            "open_issues": 6,
             "owner": "wekan",
             "repo": "wekan",
-            "stars": 21178,
+            "stars": 21179,
             "topics": [
               "docker-image",
               "foss",
@@ -3206,7 +3206,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:56:52.490Z",
+    "last_updated": "2026-11-29T01:38:00.190Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, community driven list of awesome Meteor packages, libraries, resources and shiny things",
