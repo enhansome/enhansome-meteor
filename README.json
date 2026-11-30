@@ -1437,7 +1437,7 @@
             "language": "JavaScript",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-01T20:24:33Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "veliovgroup",
             "repo": "Meteor-Files",
             "stars": 1112,
@@ -1681,7 +1681,7 @@
             "open_issues": 495,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52777,
+            "stars": 52776,
             "topics": [
               "angular",
               "capacitor",
@@ -2442,8 +2442,8 @@
             "id": 16089035,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:33:28Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-29T22:34:14Z",
+            "open_issues": 0,
             "owner": "wekan",
             "repo": "wekan",
             "stars": 21179,
@@ -3206,7 +3206,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T01:38:00.190Z",
+    "last_updated": "2026-11-30T02:11:51.151Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, community driven list of awesome Meteor packages, libraries, resources and shiny things",
