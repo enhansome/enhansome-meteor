@@ -15,7 +15,7 @@
             "id": 11591774,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-03T14:23:45Z",
+            "last_commit": "2026-12-01T20:50:27Z",
             "open_issues": 43,
             "owner": "Meteor-Community-Packages",
             "repo": "meteor-collection2",
@@ -497,7 +497,7 @@
             "open_issues": 171,
             "owner": "yogiben",
             "repo": "meteor-admin",
-            "stars": 822,
+            "stars": 821,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:25.409Z"
@@ -518,7 +518,7 @@
             "open_issues": 129,
             "owner": "gterrono",
             "repo": "houston",
-            "stars": 802,
+            "stars": 801,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:25.409Z"
@@ -1570,7 +1570,7 @@
             "open_issues": 75,
             "owner": "alethes",
             "repo": "meteor-pages",
-            "stars": 399,
+            "stars": 398,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:25.409Z"
@@ -1677,11 +1677,11 @@
             "id": 12256376,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:44:06Z",
-            "open_issues": 461,
+            "last_commit": "2026-12-02T16:16:44Z",
+            "open_issues": 457,
             "owner": "ionic-team",
             "repo": "ionic-framework",
-            "stars": 52783,
+            "stars": 52785,
             "topics": [
               "angular",
               "capacitor",
@@ -2442,11 +2442,11 @@
             "id": 16089035,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:44:03Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-02T15:57:54Z",
+            "open_issues": 0,
             "owner": "wekan",
             "repo": "wekan",
-            "stars": 21182,
+            "stars": 21184,
             "topics": [
               "docker-image",
               "foss",
@@ -2557,8 +2557,8 @@
             "id": 160796624,
             "language": "TypeScript",
             "license": "EUPL-1.2",
-            "last_commit": "2026-12-01T09:10:19Z",
-            "open_issues": 57,
+            "last_commit": "2026-12-02T10:45:28Z",
+            "open_issues": 56,
             "owner": "unchainedshop",
             "repo": "unchained",
             "stars": 205,
@@ -2803,7 +2803,7 @@
             "open_issues": 3,
             "owner": "frozeman",
             "repo": "meteor-build-client",
-            "stars": 277,
+            "stars": 278,
             "topics": []
           },
           "first_seen": "2026-08-28T04:28:25.409Z"
@@ -3041,11 +3041,11 @@
                 "id": 5625,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-20T21:57:51Z",
+                "last_commit": "2026-12-01T19:48:46Z",
                 "open_issues": 230,
                 "owner": "phusion",
                 "repo": "passenger",
-                "stars": 5092,
+                "stars": 5091,
                 "topics": [
                   "application-server",
                   "appserver",
@@ -3206,7 +3206,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:33:57.328Z",
+    "last_updated": "2026-12-02T16:24:13.625Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated, community driven list of awesome Meteor packages, libraries, resources and shiny things",

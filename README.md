@@ -64,7 +64,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 
 *Helpers and expensions for collections*
 
-* [aldeed:collection2](https://github.com/aldeed/meteor-collection2/) ⭐ 1,015 | 🐛 43 | 🌐 JavaScript | 📅 2026-11-03 - Automatic validation of insert and update operations on the client and server.
+* [aldeed:collection2](https://github.com/aldeed/meteor-collection2/) ⭐ 1,015 | 🐛 43 | 🌐 JavaScript | 📅 2026-12-01 - Automatic validation of insert and update operations on the client and server.
 * [matb33:collection-hooks](https://github.com/Meteor-Community-Packages/meteor-collection-hooks) ⭐ 656 | 🐛 51 | 🌐 JavaScript | 📅 2026-12-01 - Extends Mongo.Collection with before/after hooks for insert/update/remove/find/findOne.
 * [jagi:astronomy](https://github.com/jagi/meteor-astronomy/) ⭐ 601 | 🐛 47 | 🌐 JavaScript | 📅 2023-08-24 - The Model layer for Meteor.
 * [simple-schema](https://github.com/aldeed/simple-schema-js) ⭐ 559 | 🐛 106 | 🌐 TypeScript | 📅 2026-10-27 - A JavaScript schema validation package that supports direct validation of MongoDB update modifier objects.
@@ -104,8 +104,8 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 
 *Tools for administrating your Meteor apps*
 
-* [yogiben:admin](https://github.com/yogiben/meteor-admin) ⭐ 822 | 🐛 171 | 🌐 CoffeeScript | 📅 2017-06-23 - A complete admin dashboard solution.
-* [houston:admin](https://github.com/gterrono/houston) ⭐ 802 | 🐛 129 | 🌐 CoffeeScript | 📅 2017-05-16 - A zero-config, Django Admin-like admin for Meteor.
+* [yogiben:admin](https://github.com/yogiben/meteor-admin) ⭐ 821 | 🐛 171 | 🌐 CoffeeScript | 📅 2017-06-23 - A complete admin dashboard solution.
+* [houston:admin](https://github.com/gterrono/houston) ⭐ 801 | 🐛 129 | 🌐 CoffeeScript | 📅 2017-05-16 - A zero-config, Django Admin-like admin for Meteor.
 * [zodern:pure-admin](https://github.com/zodern/meteor-pure-admin) ⭐ 20 | 🐛 1 | 🌐 TypeScript | 📅 2023-08-31 - An isolated, customizable admin panel for Meteor.
 * [Meteor Candy](https://www.meteorcandy.com/) - Fastest and easier way to add an admin panel to your app.
 
@@ -197,7 +197,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 *Search, sort and paginate related tools*
 
 * [matteodem:easy-search](https://github.com/matteodem/meteor-easy-search) ⭐ 428 | 🐛 33 | 🌐 JavaScript | 📅 2025-05-20 - Easy-to-use search with Blaze Components (+ Elastic Search Support)
-* [alethes:pages](https://github.com/alethes/meteor-pages) ⭐ 399 | 🐛 75 | 🌐 CoffeeScript | 📅 2019-12-13 - Out of the box Meteor pagination.
+* [alethes:pages](https://github.com/alethes/meteor-pages) ⭐ 398 | 🐛 75 | 🌐 CoffeeScript | 📅 2019-12-13 - Out of the box Meteor pagination.
 * [tmeasday:publish-counts](https://github.com/percolatestudio/publish-counts) ⭐ 200 | 🐛 17 | 🌐 JavaScript | 📅 2024-03-20 - Publish the count of a cursor, in real time.
 * [meteorhacks:search-source](https://github.com/meteorhacks/search-source) ⭐ 145 | 🐛 42 | 🌐 JavaScript | 📅 2020-10-01 - Reactive Data Source for Search.
 * [percolate:find-from-publication](https://github.com/versolearning/find-from-publication) ⭐ 45 | 🐛 3 | 🌐 JavaScript | 📅 2019-05-28 - Enable finding all documents that have been published by a given publication.
@@ -207,7 +207,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 
 *Mobile Development*
 
-* [driftyco:ionic](https://github.com/driftyco/ionic) ⭐ 52,783 | 🐛 461 | 🌐 TypeScript | 📅 2026-12-01 - Official Ionic support for Meteor.
+* [driftyco:ionic](https://github.com/driftyco/ionic) ⭐ 52,785 | 🐛 457 | 🌐 TypeScript | 📅 2026-12-02 - Official Ionic support for Meteor.
 * [meteoric:ionic](https://github.com/meteoric/meteor-ionic) ⭐ 1,502 | 🐛 137 | 🌐 JavaScript | 📅 2022-08-15 - Ionic components for Meteor.
 * [martijnwalraven:meteor-ios](https://github.com/martijnwalraven/meteor-ios) ⚠️ Archived - Integrates native iOS apps with the Meteor platform through DDP.
 * [delight-im/Android-DDP](https://github.com/delight-im/Android-DDP) ⭐ 274 | 🐛 22 | 🌐 Java | 📅 2018-07-12 - DDP for clients on Android.
@@ -254,7 +254,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 ## Editor Plugins
 
 * [meteor-api](https://atom.io/packages/meteor-api) - Meteor addons for Atom.
-* [meteor-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#meteor) ⭐ 190,982 | 🐛 112 | 🌐 Shell | 📅 2026-11-29 - Completion for the meteor command.
+* [meteor-zsh](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#meteor) ⭐ 191,077 | 🐛 114 | 🌐 Shell | 📅 2026-12-02 - Completion for the meteor command.
 
 ## Scaffolding
 
@@ -277,11 +277,11 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 
 ## Open source apps
 
-* [Wekan](https://github.com/wekan/wekan) ⭐ 21,182 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-01 - Open source Trello-like kanban.
+* [Wekan](https://github.com/wekan/wekan) ⭐ 21,184 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-02 - Open source Trello-like kanban.
 * [VulcanJS](https://github.com/VulcanJS/Vulcan) ⚠️ Archived - A toolkit to quickly build apps with React, GraphQL & Meteor.
 * [Nosqlclient](https://github.com/nosqlclient/nosqlclient) ⭐ 3,459 | 🐛 19 | 🌐 JavaScript | 📅 2023-08-15 - MongoDB management tool.
 * [coauthor](https://github.com/edemaine/coauthor) ⭐ 284 | 🐛 233 | 🌐 CoffeeScript | 📅 2026-10-09 - Coauthor supercollaboration/discussion forum.
-* [Unchained Shop](https://github.com/unchainedshop/unchained) ⭐ 205 | 🐛 57 | 🌐 TypeScript | 📅 2026-12-01 - Open source Commerce platform developed with Meteor.
+* [Unchained Shop](https://github.com/unchainedshop/unchained) ⭐ 205 | 🐛 56 | 🌐 TypeScript | 📅 2026-12-02 - Open source Commerce platform developed with Meteor.
 * [radgrad2](https://github.com/radgrad/radgrad2) ⭐ 9 | 🐛 39 | 🌐 TypeScript | 📅 2023-03-04 - Meteor based education management system.
 * [Rocket.Chat](https://rocket.chat/) - Realtime chat application built with Meteor.
 
@@ -299,7 +299,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 * [Asteroid](https://github.com/mondora/asteroid) ⭐ 729 | 🐛 46 | 🌐 JavaScript | 📅 2017-08-01 - An alternative client for a Meteor backend.
 * [Famo.us](https://github.com/gadicc/meteor-famous-views/) ⭐ 329 | 🐛 51 | 🌐 JavaScript | 📅 2016-07-27 - Famo.us and Meteor.
 * [Angular 2](https://github.com/Urigo/angular2-meteor) ⭐ 296 | 🐛 5 | 📅 2017-10-16 - Working with Angular 2 and Meteor.
-* [frozeman:build-client](https://github.com/frozeman/meteor-build-client) ⭐ 277 | 🐛 3 | 🌐 JavaScript | 📅 2026-03-03 - A tool to bundle the client part of a Meteor app.
+* [frozeman:build-client](https://github.com/frozeman/meteor-build-client) ⭐ 278 | 🐛 3 | 🌐 JavaScript | 📅 2026-03-03 - A tool to bundle the client part of a Meteor app.
 * [ddp.js](https://github.com/mondora/ddp.js) ⭐ 210 | 🐛 13 | 🌐 JavaScript | 📅 2018-03-17 - Isomorphic JavaScript DDP client.
 * [Svelte](https://github.com/zodern/melte) ⭐ 33 | 🐛 14 | 🌐 JavaScript | 📅 2025-03-19 - Build cybernetically enhanced web apps with Meteor and Svelte.
 * [elm](https://github.com/ni-ko-o-kin/meteor-elm-example) ⭐ 4 | 🐛 9 | 🌐 Elm | 📅 2022-12-11 - elm as the view layer for a meteor based project.
@@ -343,7 +343,7 @@ The official Meteor resources page can be found [here](https://www.meteor.com/to
 
 ## Tutorials
 
-* [Phusion Passenger: Meteor tutorial](https://github.com/phusion/passenger/wiki/Phusion-Passenger:-Meteor-tutorial) ⭐ 5,092 | 🐛 230 | 🌐 C++ | 📅 2026-11-20
+* [Phusion Passenger: Meteor tutorial](https://github.com/phusion/passenger/wiki/Phusion-Passenger:-Meteor-tutorial) ⭐ 5,091 | 🐛 230 | 🌐 C++ | 📅 2026-12-01
 * [When a Meteor finally hits production](https://medium.com/@davidyahalomi/when-a-meteor-finally-hits-production-6c37b81f795b) - Blog post about deploying Meteor apps
 * [Transform any Meteor App into a PWA](https://dev.to/jankapunkt/transform-any-meteor-app-into-a-pwa-4k44)
 
@@ -423,4 +423,4 @@ Thank you @gillesfabio for creating this repo!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
